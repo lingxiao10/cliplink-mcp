@@ -3,7 +3,7 @@
   "name":"com.xfeixie.apps/cliplink",
   "title":"ClipLink · Douyin & WeChat Channels MP4",
   "description":"Douyin & WeChat Channels share links to MP4 with audio via BOS. One free video per IP, no key.",
-  "version":"1.0.0",
+  "version":"1.0.1",
   "websiteUrl":"https://apps.xfeixie.com/cliplink/",
   "repository":{"url":"https://github.com/lingxiao10/cliplink-mcp","source":"github"},
   "remotes":[{"type":"streamable-http","url":"https://apps.xfeixie.com/cliplink/mcp","headers":[{"name":"Authorization","isRequired":false,"isSecret":true,"description":"Optional Bearer API key. Leave empty for one free video per public IP."}]}]
